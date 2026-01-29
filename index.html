@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <!-- 検索エンジンにインデックスさせない設定 -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Corporate | Trust & Innovation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Manrope:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Manrope"', '"Noto Sans JP"', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            900: '#0f172a', // Deep Navy
+                            800: '#1e293b',
+                        },
+                        gray: {
+                            50: '#f8fafc', // Pure White / Light Gray base
+                            400: '#94a3b8',
+                        },
+                        accent: {
+                            blue: '#3b82f6', // Electric Blue (Minimal)
+                            cyan: '#06b6d4',
+                        }
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Utilities for "Disciplined" Motion */
+        body {
+            font-feature-settings: "palt";
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Scroll Reveal Animation Classes */
+        .reveal-element {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+
+        .reveal-element.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hover Interaction: Precision Line */
+        .hover-line-group:hover .hover-line {
+            width: 100%;
+        }
+        .hover-line {
+            transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Hero Image Parallax (Simple) */
+        .hero-bg {
+            animation: zoomOut 15s ease-out forwards;
+        }
+        @keyframes zoomOut {
+            from { transform: scale(1.1); }
+            to { transform: scale(1.0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-navy-900 font-sans antialiased selection:bg-navy-900 selection:text-white">
+
+    <!-- Navigation: Transparent to Solid on Scroll -->
+    <header id="main-header" class="fixed top-0 w-full z-50 transition-all duration-500 bg-transparent text-white border-b border-white/10">
+        <div class="container mx-auto px-6 lg:px-12 h-24 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <!-- Logo: Adaptive Color -->
+                <div id="logo-mark" class="w-8 h-8 bg-white transition-colors duration-500"></div>
+                <span id="logo-text" class="text-lg font-semibold tracking-wide uppercase transition-colors duration-500">Global Corp.</span>
+            </div>
+            <nav class="hidden lg:flex gap-12 text-sm font-medium tracking-wider opacity-90">
+                <a href="#" class="nav-link hover:opacity-70 transition-opacity duration-300">COMPANY</a>
+                <a href="#" class="nav-link hover:opacity-70 transition-opacity duration-300">BUSINESS</a>
+                <a href="#" class="nav-link hover:opacity-70 transition-opacity duration-300">SUSTAINABILITY</a>
+                <a href="#" class="nav-link hover:opacity-70 transition-opacity duration-300">IR</a>
+            </nav>
+            <a href="#" id="contact-btn" class="hidden lg:block px-8 py-3 border border-white/30 text-xs font-semibold tracking-widest hover:bg-white hover:text-navy-900 transition-all duration-300 uppercase">
+                Contact
+            </a>
+            <!-- Mobile Menu Icon -->
+            <button class="lg:hidden w-8 h-8 flex flex-col justify-center gap-1.5 group">
+                <span class="block w-full h-0.5 bg-current transition-all group-hover:w-3/4 ml-auto"></span>
+                <span class="block w-full h-0.5 bg-current transition-all"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section: Full Screen Immersive -->
+        <section class="relative h-screen w-full overflow-hidden flex items-center">
+            <!-- Background Image -->
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop" 
+                     alt="Modern Architecture" 
+                     class="w-full h-full object-cover hero-bg">
+                <!-- Overlay: Gradient for readability and mood -->
+                <div class="absolute inset-0 bg-navy-900/40 mix-blend-multiply"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-navy-900/80 via-navy-900/30 to-transparent"></div>
+            </div>
+
+            <!-- Content: Minimal & Left Aligned -->
+            <div class="relative z-10 container mx-auto px-6 lg:px-12 pt-20">
+                <div class="max-w-4xl reveal-element">
+                    <div class="flex items-center gap-4 mb-8">
+                        <span class="h-[1px] w-12 bg-accent-blue"></span>
+                        <span class="text-accent-blue font-medium tracking-[0.2em] text-xs uppercase">Est. 1924</span>
+                    </div>
+                    
+                    <h1 class="text-6xl lg:text-8xl font-light leading-none text-white tracking-tight mb-8">
+                        Trust <br>
+                        <span class="font-bold">Beyond</span> <br>
+                        Borders.
+                    </h1>
+                    
+                    <p class="text-white/80 text-lg lg:text-xl leading-relaxed mb-12 font-light max-w-xl border-l border-white/20 pl-8">
+                        静謐な知性と、揺るぎない技術。<br>
+                        私たちは世界のインフラを支え、<br>
+                        まだ見ぬ未来を構築します。
+                    </p>
+                    
+                    <div class="flex gap-6">
+                        <a href="#" class="group inline-flex items-center justify-center px-10 py-4 bg-white text-navy-900 text-sm tracking-widest font-semibold hover:bg-accent-blue hover:text-white transition-all duration-300 min-w-[200px]">
+                            OUR PHILOSOPHY
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-12 left-12 lg:left-24 flex flex-col items-start gap-4 z-10 opacity-60">
+                <span class="text-white text-[10px] tracking-[0.3em] uppercase rotate-90 origin-left translate-x-1">Scroll</span>
+                <div class="w-[1px] h-24 bg-white/20 overflow-hidden">
+                    <div class="w-full h-1/2 bg-white animate-[drop_2s_infinite]"></div>
+                </div>
+            </div>
+            <style>
+                @keyframes drop {
+                    0% { transform: translateY(-100%); }
+                    100% { transform: translateY(200%); }
+                }
+            </style>
+        </section>
+
+        <!-- Main Layout: Grid System & Mathematical Harmony -->
+        <section class="py-32 px-6 lg:px-12 bg-white relative z-20">
+            <div class="container mx-auto">
+                
+                <!-- Section Header -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-24 border-t border-gray-200 pt-8 reveal-element">
+                    <div class="lg:col-span-3">
+                        <h2 class="text-sm font-bold tracking-[0.2em] uppercase text-gray-400">Our Value</h2>
+                    </div>
+                    <div class="lg:col-span-9">
+                        <p class="text-3xl lg:text-4xl leading-snug font-light text-navy-900">
+                            数理的な正確さと、人間中心の思想。<br>
+                            <span class="font-semibold">秩序ある革新</span>が、社会に新しい基準をもたらします。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 3-Column Grid Content -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-16 reveal-element">
+                    
+                    <!-- Card 1: Advisory -->
+                    <a href="#" class="group hover-line-group block">
+                        <div class="aspect-[4/3] overflow-hidden mb-8 bg-gray-100 relative">
+                             <!-- Image Updated: Financial/Business data -->
+                            <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=2070&auto=format&fit=crop" 
+                                 alt="Financial Analysis" 
+                                 class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0"
+                                 loading="lazy">
+                        </div>
+                        <h3 class="text-2xl font-medium mb-3 group-hover:text-accent-blue transition-colors duration-300">Advisory</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6 text-sm">
+                            グローバル市場における深い洞察と経験に基づき、<br>最適な戦略的アドバイザリーを提供します。
+                        </p>
+                        <div class="w-full h-[1px] bg-gray-200 relative">
+                            <div class="absolute left-0 top-0 h-full bg-navy-900 w-0 hover-line"></div>
+                        </div>
+                        <div class="flex justify-between items-center mt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                             <span class="text-xs tracking-widest uppercase">View Details</span>
+                             <span class="text-lg">→</span>
+                        </div>
+                    </a>
+
+                    <!-- Card 2: Technology -->
+                    <a href="#" class="group hover-line-group block">
+                        <div class="aspect-[4/3] overflow-hidden mb-8 bg-gray-100 relative">
+                            <!-- Image Updated: Blue Network/Global Tech -->
+                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop" 
+                                 alt="Technology Structure" 
+                                 class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0"
+                                 loading="lazy">
+                        </div>
+                        <h3 class="text-2xl font-medium mb-3 group-hover:text-accent-blue transition-colors duration-300">Technology</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6 text-sm">
+                            最先端のテクノロジーを実装し、<br>堅牢かつ柔軟なデジタルインフラを構築します。
+                        </p>
+                        <div class="w-full h-[1px] bg-gray-200 relative">
+                            <div class="absolute left-0 top-0 h-full bg-navy-900 w-0 hover-line"></div>
+                        </div>
+                        <div class="flex justify-between items-center mt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                             <span class="text-xs tracking-widest uppercase">View Details</span>
+                             <span class="text-lg">→</span>
+                        </div>
+                    </a>
+
+                    <!-- Card 3: Sustainability -->
+                    <a href="#" class="group hover-line-group block">
+                        <div class="aspect-[4/3] overflow-hidden mb-8 bg-gray-100 relative">
+                            <!-- Image Updated: Clean Nature/Leaf -->
+                            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=2070&auto=format&fit=crop" 
+                                 alt="Sustainability" 
+                                 class="w-full h-full object-cover grayscale transition-all duration-500 group-hover:grayscale-0"
+                                 loading="lazy">
+                        </div>
+                        <h3 class="text-2xl font-medium mb-3 group-hover:text-accent-blue transition-colors duration-300">Sustainability</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6 text-sm">
+                            環境への配慮と経済合理性を両立させ、<br>永続的な企業価値の向上を目指します。
+                        </p>
+                        <div class="w-full h-[1px] bg-gray-200 relative">
+                            <div class="absolute left-0 top-0 h-full bg-navy-900 w-0 hover-line"></div>
+                        </div>
+                        <div class="flex justify-between items-center mt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                             <span class="text-xs tracking-widest uppercase">View Details</span>
+                             <span class="text-lg">→</span>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- News Section: Dark & Sophisticated (Brand Aligned) -->
+        <section class="py-32 bg-navy-900 text-white reveal-element relative overflow-hidden">
+            <!-- Subtle Top Line Gradient -->
+            <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
+
+            <div class="container mx-auto px-6 lg:px-12 max-w-5xl relative z-10">
+                
+                <!-- News Header: Minimal & Sharp -->
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                    <div>
+                        <span class="text-accent-blue font-medium tracking-[0.2em] text-xs uppercase mb-4 block flex items-center gap-3">
+                            <span class="w-6 h-px bg-accent-blue"></span>
+                            Latest Updates
+                        </span>
+                        <h2 class="text-4xl lg:text-5xl font-light tracking-tight text-white">News & Topics</h2>
+                    </div>
+                    <!-- View All Button (Desktop: Minimal Text Link) -->
+                    <a href="#" class="hidden md:inline-flex items-center gap-3 text-xs font-bold tracking-widest text-gray-400 hover:text-white transition-colors duration-300 group uppercase">
+                        View All News
+                        <span class="w-8 h-px bg-gray-600 group-hover:bg-white transition-colors duration-300"></span>
+                    </a>
+                </div>
+
+                <!-- News List: Disciplined Grid -->
+                <div class="border-t border-white/10">
+                    
+                    <!-- Item 1 -->
+                    <a href="#" class="group block py-10 border-b border-white/10 hover:bg-white/5 transition-all duration-500 px-4 -mx-4 rounded-sm">
+                        <div class="flex flex-col md:flex-row md:items-baseline gap-4 md:gap-16">
+                            <span class="text-sm text-accent-blue font-medium tracking-wide tabular-nums shrink-0 opacity-80 group-hover:opacity-100 transition-opacity">2025.12.16</span>
+                            <div class="flex-grow flex justify-between items-center w-full">
+                                <span class="text-lg font-light text-white/90 group-hover:text-white transition-colors duration-300 leading-snug">
+                                    米国親会社 Qnityよりお知らせ 〜 SEMICON JAPAN 2025〜
+                                </span>
+                                <span class="text-white/30 text-xl font-light opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500 ease-out">→</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Item 2 -->
+                    <a href="#" class="group block py-10 border-b border-white/10 hover:bg-white/5 transition-all duration-500 px-4 -mx-4 rounded-sm">
+                        <div class="flex flex-col md:flex-row md:items-baseline gap-4 md:gap-16">
+                            <span class="text-sm text-gray-500 group-hover:text-accent-blue transition-colors duration-300 font-medium tracking-wide tabular-nums shrink-0">2025.11.13</span>
+                            <div class="flex-grow flex justify-between items-center w-full">
+                                <span class="text-lg font-light text-white/90 group-hover:text-white transition-colors duration-300 leading-snug">
+                                    令和7年度「職場まるごと健康宣言」について
+                                </span>
+                                <span class="text-white/30 text-xl font-light opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500 ease-out">→</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Item 3 -->
+                    <a href="#" class="group block py-10 border-b border-white/10 hover:bg-white/5 transition-all duration-500 px-4 -mx-4 rounded-sm">
+                        <div class="flex flex-col md:flex-row md:items-baseline gap-4 md:gap-16">
+                            <span class="text-sm text-gray-500 group-hover:text-accent-blue transition-colors duration-300 font-medium tracking-wide tabular-nums shrink-0">2025.10.01</span>
+                            <div class="flex-grow flex justify-between items-center w-full">
+                                <span class="text-lg font-light text-white/90 group-hover:text-white transition-colors duration-300 leading-snug">
+                                    Webサイトをリニューアルいたしました
+                                </span>
+                                <span class="text-white/30 text-xl font-light opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500 ease-out">→</span>
+                            </div>
+                        </div>
+                    </a>
+
+                </div>
+
+                <!-- Mobile View All Button -->
+                <div class="mt-12 flex justify-center md:hidden">
+                    <a href="#" class="px-8 py-3 border border-white/20 text-xs font-semibold tracking-widest text-white hover:bg-white hover:text-navy-900 transition-all duration-300 uppercase">
+                        View All News
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="bg-gray-50 border-t border-gray-200 py-12">
+            <div class="container mx-auto px-6 lg:px-12 flex justify-between items-end text-xs text-navy-900/40 uppercase tracking-widest">
+                <div>&copy; 2024 Global Corp.</div>
+                <div>Tokyo / New York / London</div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Header Scroll Interaction
+        const header = document.getElementById('main-header');
+        const logoMark = document.getElementById('logo-mark');
+        const logoText = document.getElementById('logo-text');
+        const contactBtn = document.getElementById('contact-btn');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                // Scrolled State: Solid White
+                header.classList.remove('bg-transparent', 'text-white', 'border-white/10');
+                header.classList.add('bg-white/95', 'backdrop-blur-md', 'text-navy-900', 'shadow-sm', 'border-gray-200');
+                
+                logoMark.classList.remove('bg-white');
+                logoMark.classList.add('bg-navy-900');
+                
+                contactBtn.classList.remove('border-white/30', 'hover:bg-white', 'hover:text-navy-900');
+                contactBtn.classList.add('border-navy-900', 'hover:bg-navy-900', 'hover:text-white');
+            } else {
+                // Initial State: Transparent
+                header.classList.add('bg-transparent', 'text-white', 'border-white/10');
+                header.classList.remove('bg-white/95', 'backdrop-blur-md', 'text-navy-900', 'shadow-sm', 'border-gray-200');
+                
+                logoMark.classList.add('bg-white');
+                logoMark.classList.remove('bg-navy-900');
+
+                contactBtn.classList.add('border-white/30', 'hover:bg-white', 'hover:text-navy-900');
+                contactBtn.classList.remove('border-navy-900', 'hover:bg-navy-900', 'hover:text-white');
+            }
+        });
+
+        // Intersection Observer
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target); // Play only once
+                    }
+                });
+            }, observerOptions);
+
+            const elements = document.querySelectorAll('.reveal-element');
+            elements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
